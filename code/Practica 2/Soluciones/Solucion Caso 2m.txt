@@ -1,0 +1,24 @@
+Base de conocimientos: FicherosPrueba/BC-2.txt Base de hechos: FicherosPrueba/BH-2m.txt
+
+Conjunto conflicto: R2, R3, R5
+Regla a aplicar: R5
+	Los antecedentes son : les2pivRM, visitanteRM
+	La nueva meta es: visitanteRM
+	La nueva meta es: les2pivRM
+	Caso 1: 1
+	Caso 3: -0.1
+	Caso 2 añadiendo a la meta ganaRM el resultado de R5:  -0.1
+Regla a aplicar: R3
+	Los antecedentes son : publicoMayEST
+	La nueva meta es: publicoMayEST
+	Caso 3: -0.26
+	Caso 2 añadiendo a la meta ganaRM el resultado de R3:  -0.334
+Regla a aplicar: R2
+	Los antecedentes son : arbMod
+	La nueva meta es: arbMod
+	Caso 3: 0.75
+	Caso 2 añadiendo a la meta ganaRM el resultado de R2:  0.625
+Hecho añadido: ganaRM con factor de certeza: 0.625
+
+Conclusión:
+Existen señales que sugieren que ganaRM podría darse.

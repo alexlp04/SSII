@@ -1,0 +1,22 @@
+Base de conocimientos: FicherosPrueba/BC-2.txt Base de hechos: FicherosPrueba/BH-2e.txt
+
+Conjunto conflicto: R1, R4, R6
+Regla a aplicar: R6
+	Los antecedentes son : les2pivEST
+	La nueva meta es: les2pivEST
+	Caso 3: -0.6
+	Caso 2 añadiendo a la meta ganaEST el resultado de R6:  -0.6
+Regla a aplicar: R4
+	Los antecedentes son : publicoEqui
+	La nueva meta es: publicoEqui
+	Caso 3: -0.193
+	Caso 2 añadiendo a la meta ganaEST el resultado de R4:  -0.677
+Regla a aplicar: R1
+	Los antecedentes son : arbMod
+	La nueva meta es: arbMod
+	Caso 3: 0.4
+	Caso 2 añadiendo a la meta ganaEST el resultado de R1:  -0.462
+Hecho añadido: ganaEST con factor de certeza: -0.462
+
+Conclusión:
+La información no es clara, no se puede confirmar si ganaEST sucederá.

@@ -1,0 +1,50 @@
+Base de conocimientos: FicherosPrueba/BC-A.txt Base de hechos: FicherosPrueba/BH-A.txt
+
+Conjunto conflicto: R2, R5, R6
+Regla a aplicar: R6
+	Los antecedentes son : noTiempo, motivado
+	La nueva meta es: motivado
+Conjunto conflicto: R4
+Regla a aplicar: R4
+	Los antecedentes son : buenaOferta, encuentroAmigo
+	La nueva meta es: encuentroAmigo
+	La nueva meta es: buenaOferta
+	Caso 1: 0.6
+	Caso 3: 0.36
+Hecho añadido: motivado con factor de certeza: 0.36
+	La nueva meta es: noTiempo
+	Caso 1: 0.36
+	Caso 3: 0.072
+	Caso 2 añadiendo a la meta gimnasio el resultado de R6:  0.072
+Regla a aplicar: R5
+	Los antecedentes son : motivado, estoyContento
+	La nueva meta es: estoyContento
+Conjunto conflicto: R3
+Regla a aplicar: R3
+	Los antecedentes son : aprueboExamen
+	La nueva meta es: aprueboExamen
+	Caso 3: 0.16
+Hecho añadido: estoyContento con factor de certeza: 0.16
+	La nueva meta es: motivado
+	Caso 1: 0.16
+	Caso 3: 0.112
+	Caso 2 añadiendo a la meta gimnasio el resultado de R5:  0.176
+Regla a aplicar: R2
+	Los antecedentes son : noMotivado, noTiempo
+	La nueva meta es: noTiempo
+	La nueva meta es: noMotivado
+Conjunto conflicto: R1
+Regla a aplicar: R1
+	Los antecedentes son : hayAtasco, cansado
+	La nueva meta es: cansado
+	La nueva meta es: hayAtasco
+	Caso 1: 0.3
+	Caso 3: 0.099
+Hecho añadido: noMotivado con factor de certeza: 0.099
+	Caso 1: 0.099
+	Caso 3: -0.05
+	Caso 2 añadiendo a la meta gimnasio el resultado de R2:  0.133
+Hecho añadido: gimnasio con factor de certeza: 0.133
+
+Conclusión:
+Hay una posibilidad limitada de que gimnasio ocurra.

@@ -1,0 +1,9 @@
+6
+hayAtasco, FC=0.3
+cansado, FC=-0.4
+noTiempo, FC=0.5
+buenaOferta, FC=0.7
+encuentroAmigo, FC=0.6
+aprueboExamen, FC=0.2
+Objetivo
+gimnasio

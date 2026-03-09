@@ -1,0 +1,50 @@
+Base de conocimientos: FicherosPrueba/BC-3.txt Base de hechos: FicherosPrueba/BH-3.txt
+
+Conjunto conflicto: R5, R6, R7
+Regla a aplicar: R7
+	Los antecedentes son : joven, bebe
+	La nueva meta es: bebe
+	La nueva meta es: joven
+	Caso 1: 0.4
+	Caso 3: 0.28
+	Caso 2 añadiendo a la meta accidente el resultado de R7:  0.28
+Regla a aplicar: R6
+	Los antecedentes son : cansado
+	La nueva meta es: cansado
+Conjunto conflicto: R3, R4
+Regla a aplicar: R4
+	Los antecedentes son : conducemas3
+	La nueva meta es: conducemas3
+	Caso 3: 0
+	Caso 2 añadiendo a la meta cansado el resultado de R4:  0
+Regla a aplicar: R3
+	Los antecedentes son : conduce2_3
+	La nueva meta es: conduce2_3
+	Caso 3: 0.5
+	Caso 2 añadiendo a la meta cansado el resultado de R3:  0.5
+Hecho añadido: cansado con factor de certeza: 0.5
+	Caso 3: 0.25
+	Caso 2 añadiendo a la meta accidente el resultado de R6:  0.46
+Regla a aplicar: R5
+	Los antecedentes son : experimentado, acompaniado
+	La nueva meta es: acompaniado
+	La nueva meta es: experimentado
+Conjunto conflicto: R1, R2
+Regla a aplicar: R2
+	Los antecedentes son : mas3anios
+	La nueva meta es: mas3anios
+	Caso 3: 0.9
+	Caso 2 añadiendo a la meta experimentado el resultado de R2:  0.9
+Regla a aplicar: R1
+	Los antecedentes son : 2_3anios
+	La nueva meta es: 2_3anios
+	Caso 3: 0
+	Caso 2 añadiendo a la meta experimentado el resultado de R1:  0.9
+Hecho añadido: experimentado con factor de certeza: 0.9
+	Caso 1: -1
+	Caso 3: -0
+	Caso 2 añadiendo a la meta accidente el resultado de R5:  0.46
+Hecho añadido: accidente con factor de certeza: 0.46
+
+Conclusión:
+Hay una posibilidad limitada de que accidente ocurra.

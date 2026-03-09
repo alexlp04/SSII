@@ -1,0 +1,33 @@
+Base de conocimientos: FicherosPrueba/BC-1.txt Base de hechos: FicherosPrueba/BH-1.txt
+
+Conjunto conflicto: R1, R2
+Regla a aplicar: R2
+	Los antecedentes son : h4
+	La nueva meta es: h4
+	Caso 3: 0.6
+	Caso 2 añadiendo a la meta h1 el resultado de R2:  0.6
+Regla a aplicar: R1
+	Los antecedentes son : h2, h3
+	La nueva meta es: h3
+Conjunto conflicto: R3, R4
+Regla a aplicar: R4
+	Los antecedentes son : h7
+	La nueva meta es: h7
+	Caso 3: -0.25
+	Caso 2 añadiendo a la meta h3 el resultado de R4:  -0.25
+Regla a aplicar: R3
+	Los antecedentes son : h5, h6
+	La nueva meta es: h6
+	La nueva meta es: h5
+	Caso 1: 0.6
+	Caso 3: 0.42
+	Caso 2 añadiendo a la meta h3 el resultado de R3:  0.227
+Hecho añadido: h3 con factor de certeza: 0.227
+	La nueva meta es: h2
+	Caso 1: 0.3
+	Caso 3: 0.15
+	Caso 2 añadiendo a la meta h1 el resultado de R1:  0.66
+Hecho añadido: h1 con factor de certeza: 0.66
+
+Conclusión:
+Las pruebas respaldan la probabilidad de que h1 suceda.

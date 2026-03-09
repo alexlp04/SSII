@@ -1,0 +1,7 @@
+6
+R1: Si hayAtasco o cansado Entonces noMotivado, FC=0.33
+R2: Si noMotivado y noTiempo Entonces gimnasio, FC=-0.5
+R3: Si aprueboExamen Entonces estoyContento, FC=0.8
+R4: Si buenaOferta y encuentroAmigo Entonces motivado, FC=0.6
+R5: Si motivado y estoyContento Entonces gimnasio, FC=0.7
+R6: Si noTiempo y motivado Entonces gimnasio, FC=0.2
